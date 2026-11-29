@@ -1,0 +1,4 @@
+CUSTOMER|CUST-103|Pedro Penduko|pedro@yahoo.com|pedro.penduko|user123|0920-555-1234|REGULAR|80
+ADMIN|ADM-001|Mark Kirby Almanza (Administrator)|almanza.mark.kirby@admin.com|almanza.mark.kirby.admin|admin123|EMP-001|IT & Operations|1234
+CUSTOMER|CUST-102|Maria Santos|maria@gmail.com|maria.santos|user123|0918-987-6543|SENIOR_PWD|250
+CUSTOMER|CUST-101|Mark Kirby Almanza|almanza.mark.kirby@gmail.com|almanza.mark.kirby|user123|0917-123-4567|STUDENT|200

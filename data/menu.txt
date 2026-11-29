@@ -1,0 +1,14 @@
+MEAL|M103|Creamy Truffle Carbonara|Fettuccine tossed in smoked bacon and truffle cream.|320.00|20|MEAL|NON_SPICY|false|15
+MEAL|M102|Sizzling Ribeye Steak|Prime cut ribeye served with mushroom gravy & herb butter.|480.00|15|MEAL|NON_SPICY|false|20
+MEAL|M101|Classic Wagyu Burger|Juicy 100% Wagyu patty, cheddar, and chef secret sauce.|250.00|25|MEAL|MILD|false|12
+MEAL|M105|Crispy Chicken Katsu|Crispy panko chicken cutlet served with Japanese curry.|220.00|22|MEAL|MILD|false|14
+BEVERAGE|B204|Japanese Matcha Latte|Ceremonial Uji green tea blended with fresh milk.|150.00|30|BEVERAGE|LARGE|false|50
+MEAL|M104|Spicy Kimchi Rice Bowl|Stir-fried rice with aged kimchi, fried tofu, and sunny egg.|180.00|30|MEAL|SPICY|true|10
+BEVERAGE|B202|Iced Caramel Macchiato|Fresh espresso layered with vanilla syrup and caramel.|140.00|35|BEVERAGE|LARGE|false|50
+COMBO|C402|Student Saver Combo|Kimchi Rice Bowl + Artisan Hot Americano (20% Bundle Savings)|0.00|25|COMBO|0.2000|M104,B203
+BEVERAGE|B203|Artisan Hot Americano|Rich double shot Arabica espresso with steaming water.|110.00|50|BEVERAGE|REGULAR|true|0
+DESSERT|D303|Mango Sticky Rice|Sweet glutinous rice with ripe mango and coconut cream.|130.00|20|DESSERT|290|true|false
+COMBO|C401|Ultimate Feast Combo|Wagyu Burger + Brown Sugar Milk Tea + Lava Cake (15% Bundle Savings)|0.00|15|COMBO|0.1500|M101,B201,D301
+DESSERT|D302|Classic NY Cheesecake|Creamy cheesecake on graham crust with berry coulis.|180.00|15|DESSERT|380|true|true
+BEVERAGE|B201|Brown Sugar Milk Tea|Rich Taiwan black tea with brown sugar pearls.|120.00|40|BEVERAGE|REGULAR|false|75
+DESSERT|D301|Chocolate Lava Cake|Warm chocolate cake with molten fudge center.|160.00|18|DESSERT|420|false|true
